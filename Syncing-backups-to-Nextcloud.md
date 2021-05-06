@@ -1,9 +1,1 @@
-Have nextcloudcmd installed on machine:
-
-```
-sudo add-apt-repository ppa:nextcloud-devs/client
-sudo apt update
-sudo apt install nextcloud-client
-```
-
-nextcloudcmd --user backups --password <PASSWORD> /path/to/backup https://drive.wakoma.net/nextcloud/remote.php/webdav/backup/
+The [following link](https://docs.nextcloud.com/server/13.0.0/user_manual/files/access_webdav.html#creating-webdav-mounts-on-the-linux-command-line) explains how to mount a folder to a webdav url.
