@@ -1,4 +1,4 @@
-The [following link](https://docs.nextcloud.com/server/13.0.0/user_manual/files/access_webdav.html#creating-webdav-mounts-on-the-linux-command-line) explains how to mount a folder to a webdav url.
+The [following link](https://docs.nextcloud.com/server/20/user_manual/en/files/access_webdav.html#creating-webdav-mounts-on-the-linux-command-line) explains how to mount a folder to a webdav url.
 
 # Restore backup
 
