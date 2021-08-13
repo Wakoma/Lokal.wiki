@@ -1,5 +1,10 @@
 The [following link](https://docs.nextcloud.com/server/20/user_manual/en/files/access_webdav.html#creating-webdav-mounts-on-the-linux-command-line) explains how to mount a folder to a webdav url.
 
+You can also curl the backup locally, e.g:
+
+ - `curl --user '***:***' 'https://drive.wakoma.net/remote.php/dav/files/***/2021-08-13_14-25-30/2021-08-13_14-25-30.volumes.tar.gzip' --output /tmp/wp.volumes.tar.gzip`
+ - `curl --user '***:***' 'https://drive.wakoma.net/remote.php/dav/files/***/2021-08-13_14-25-30/2021-08-13_14-25-30.mysql.dump.sql.gzip' --output /tmp/wp.mysql.dump.sql.gzip`
+
 # Restore backup
 
 1. Download backup from nextcloud (2 files)
