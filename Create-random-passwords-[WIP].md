@@ -2,6 +2,9 @@ Current way, this could potentially change in the future and should eventually f
 
 # For Traefik
 `RAW_PASSWD=$(pwgen 16 1); ENCODED_PASSWD=$(echo ${RAW_PASSWD} | htpasswd -niB admin)`
+
+___
+
 `echo $RAW_PASSWD`
 
 Jukahpheiphaer2I
