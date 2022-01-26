@@ -33,5 +33,7 @@ On sysadmin machine:
   1. Ask them to install lokal using the credentials provided as before
 
 *1 On sysadmin machine, run `wg genkey` and paste output
+
 *2 On sysadmin machine, run ` echo <corresponding-private-key> | wg pubkey`
+
 *3 Decide on an IP that is not already used in server config, and is part of 10.179.0.0/16 range
