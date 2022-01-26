@@ -6,7 +6,7 @@ PrivateKey = <*1>
 Address = <*3>/32
 
 [Peer]
-PublicKey = <*2>  # Corresponding private key is that of server conf's Interface section
+PublicKey = <*2.2>
 AllowedIPs = 10.179.0.0/16
 Endpoint = <IP-of-WG-server>:51820
 PersistentKeepalive = 25
@@ -20,8 +20,8 @@ On server:
 ```
 [Peer]
 # Description as comment here
-PublicKey = <*2>  # Corresponds to private key of client config Interface
-AllowedIPs = <*3>/32  # Matches address of client config Interface
+PublicKey = <*2.1>
+AllowedIPs = <*3>/32
 ```
 
  1. `systemctl restart wg-quick@wg0`
@@ -34,6 +34,8 @@ On sysadmin machine:
 
 *1 On sysadmin machine, run `wg genkey` and paste output
 
-*2 On sysadmin machine, run ` echo <corresponding-private-key> | wg pubkey`
+*2.1 On sysadmin machine, run ` echo <private-key-client-interface> | wg pubkey`
+
+*2.2 On sysadmin machine, run ` echo <private-key-server-interface> | wg pubkey`
 
 *3 Decide on an IP that is not already used in server config, and is part of 10.179.0.0/16 range
