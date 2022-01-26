@@ -41,6 +41,6 @@ ___
 On sysadmin machine:
   1. Browse to nextcloud 'lokal' account
   1. upload client config (`wg0-client.conf`) to appropriately named subdirectory under path, 'client-bundles'
-  1. Share file with desired client (create account if it doesn't yet exist)
+  1. Share file with desired client (create account if it doesn't yet exist, add to client group, 1GB quota)
   1. As client, create API credentials
   1. Ask them to install lokal using the credentials provided as before
