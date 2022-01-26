@@ -24,18 +24,23 @@ PublicKey = <*2.1>
 AllowedIPs = <*3>/32
 ```
 
- 1. `systemctl restart wg-quick@wg0`
+Make the following substitutions to the text files:
 
+<*1> On sysadmin machine, run `wg genkey` and paste output
+
+<*2.1> On sysadmin machine, run ` echo <private-key-client-interface> | wg pubkey`
+
+<*2.2> On sysadmin machine, run ` echo <private-key-server-interface> | wg pubkey`
+
+<*3> Decide on an IP that is not already used in server config, and is part of 10.179.0.0/16 range
+___
+
+On server:
+  1. `systemctl restart wg-quick@wg0`
+___
 On sysadmin machine:
   1. Browse to nextcloud 'lokal' account
-  1. upload client config to path 'client-bundles'
-  1. Share file with desired client
+  1. upload client config (`wg0-client.conf`) to path 'client-bundles'
+  1. Share file with desired client (create account if it doesn't yet exist)
+  1. As client, create API credentials
   1. Ask them to install lokal using the credentials provided as before
-
-*1 On sysadmin machine, run `wg genkey` and paste output
-
-*2.1 On sysadmin machine, run ` echo <private-key-client-interface> | wg pubkey`
-
-*2.2 On sysadmin machine, run ` echo <private-key-server-interface> | wg pubkey`
-
-*3 Decide on an IP that is not already used in server config, and is part of 10.179.0.0/16 range
