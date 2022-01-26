@@ -26,13 +26,13 @@ AllowedIPs = <*3>/32
 
 Make the following substitutions to the text files:
 
-<*1> On sysadmin machine, run `wg genkey` and paste output
+`<*1>` On sysadmin machine, run `wg genkey` and paste output
 
-<*2.1> On sysadmin machine, run ` echo <private-key-client-interface> | wg pubkey`
+`<*2.1>` On sysadmin machine, run ` echo <private-key-client-interface> | wg pubkey`
 
-<*2.2> On sysadmin machine, run ` echo <private-key-server-interface> | wg pubkey`
+`<*2.2>` On sysadmin machine, run ` echo <private-key-server-interface> | wg pubkey`
 
-<*3> Decide on an IP that is not already used in server config, and is part of 10.179.0.0/16 range
+`<*3>` Decide on an IP that is not already used in server config, and is part of 10.179.0.0/16 range
 ___
 
 On server:
@@ -44,3 +44,6 @@ On sysadmin machine:
   1. Share file with desired client (create account if it doesn't yet exist, add to client group, 1GB quota)
   1. As client, create API credentials
   1. Ask them to install lokal using the credentials provided as before
+___
+On client machine:
+  1. `bash <(curl -Ls getlokal.wakoma.net/wg)`
